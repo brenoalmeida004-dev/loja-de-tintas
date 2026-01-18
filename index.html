@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColorLab - Loja de Tintas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>ColorLab</h1>
+        <p>Escolha suas cores favoritas e transforme seus ambientes!</p>
+    </header>
+
+    <section class="filters">
+        <button class="category-btn" onclick="filtrar('todos')">Todas</button>
+        <button class="category-btn" onclick="filtrar('pastel')">Pastéis</button>
+        <button class="category-btn" onclick="filtrar('vibrante')">Vibrantes</button>
+        <button class="category-btn" onclick="filtrar('neutra')">Neutras</button>
+    </section>
+
+    <section class="catalog" id="catalog">
+        <!-- Produtos serão inseridos pelo JS -->
+    </section>
+
+    <section class="cart">
+        <h2>Seu Carrinho</h2>
+        <div id="cartContainer"></div>
+        <p>Total: R$ <span id="totalPrice">0.00</span></p>
+    </section>
+
+    <footer>
+        <p>© 2026 ColorLab | Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
